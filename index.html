@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Yeonjin Kim — Visual Design Portfolio</title>
+  <meta name="description" content="Selected work by Yeonjin Kim, an independent visual designer based in South Korea. Identity, graphics, objects and moving images.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="work.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <section id="home" class="home" aria-label="Selected works">
+      <div class="frame">
+        <h1><a href="#home" class="wordmark" aria-label="Yeonjin Kim, home"><img src="assets/type/yeonjin.svg" alt="YEONJIN©"></a></h1>
+        <nav aria-label="Main">
+          <span><button id="index">Index</button>, <a href="#about">About</a></span>
+          <a class="year" href="#archive" aria-label="2026 Archive">2026<span> Archive</span></a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="intro">
+          <p>Independent Visual designer<br>working across identity, graphics,<br>objects and moving images.</p>
+          <p>Based in South Korea.</p>
+        </div>
+        <div class="works">
+          <h2>SELECTED WORKS (04)</h2>
+          <div id="list"></div>
+        </div>
+        <div id="reel" role="region" aria-label="Project carousel. Swipe, scroll or use arrow keys.">
+          <div id="track"></div>
+          <button class="bracket prev" aria-label="Previous project"><svg viewBox="0 0 48 120" aria-hidden="true"><path d="M48 0H16L0 16V104L16 120H48C19 108 2 86 2 60S19 12 48 0Z"/></svg></button>
+          <button class="bracket next" aria-label="Next project"><svg viewBox="0 0 48 120" aria-hidden="true"><path d="M0 0H32L48 16V104L32 120H0C29 108 46 86 46 60S29 12 0 0Z"/></svg></button>
+        </div>
+        <div class="caption" aria-live="polite" aria-atomic="true">
+          <a id="project-link"></a><span id="discipline"></span><span id="number"></span>
+        </div>
+        <footer><span>VISUAL DESIGN PORTFOLIO</span><span>© 2026 YEONJIN KIM</span></footer>
+      </div>
+    </section>
+    <section id="archive" class="page" hidden aria-label="2026 Archive">
+      <a class="close" href="#home">Close X</a>
+      <h1>2026 [ARCHIVE]</h1>
+      <div id="archive-list"></div>
+    </section>
+    <section id="about" class="page" hidden aria-label="About Yeonjin Kim">
+      <a class="close" href="#home">Close X</a>
+      <p class="bio">Yeonjin Kim is a visual designer based in South Korea, working across brand identity, graphic design, typography, and moving images. With a background in fashion, she explores the relationship between visual language, objects, and everyday experiences, translating conceptual ideas into cohesive visual systems across digital, print, and physical media.</p>
+      <div class="info">
+        <h2>Selected Work</h2>
+        <a href="#home">Index</a><br><a href="#playground">Playground</a>
+        <h2>Practice</h2>
+        <p>Brand Identity<br>Graphic Design<br>Editorial Design<br>Typography<br>Art Direction<br>Moving Image</p>
+        <h2>Background</h2>
+        <p>Visual Media Design<br>Fashion Design</p>
+        <h2><a href="#contact">Contact</a></h2>
+        <a href="#contact" class="email"></a><br>
+        <a href="https://www.instagram.com/yjinnin/" target="_blank" rel="noopener noreferrer">@yjinnin</a>
+        <p class="rights">© 2026 Yeonjin Kim<br>All rights reserved.</p>
+      </div>
+      <img class="portrait" src="assets/images/portrait.jpeg" alt="Yeonjin Kim" width="1654" height="2126">
+    </section>
+    <section id="project" class="page" hidden aria-label="Project details">
+      <a class="close" href="#home">Close X</a>
+      <div class="project-head">
+        <div><h1><img id="title-art" alt=""></h1><div id="credit"></div></div>
+        <div class="overview"><h2>OVERVIEW</h2><div id="copy"></div></div>
+        <div class="sections"><h2>PROJECT INDEX</h2><div id="chapters"></div></div>
+      </div>
+      <div class="gallery"></div>
+    </section>
+    <section id="playground" class="page" hidden aria-label="Playground">
+      <a class="close" href="#home">Close X</a>
+      <h1>PLAYGROUND</h1>
+      <div class="grid"></div>
+    </section>
+    <section id="contact" class="page" hidden aria-label="Contact">
+      <a class="close" href="#home">Close X</a>
+      <div class="address">
+        <h1>CONTACT</h1>
+        <a class="email"></a>
+        <button id="copy-email">Copy</button>
+      </div>
+      <form>
+        <label for="subject">SUBJECT</label>
+        <input name="subject" id="subject" maxlength="120" autocomplete="off" required>
+        <label for="message">MESSAGE</label>
+        <textarea id="message" name="message" rows="8" maxlength="1200" required></textarea>
+        <button type="submit">Open email app ↗</button>
+        <p id="status" role="status">Review and send your draft in your email app.</p>
+      </form>
+    </section>
+  </main>
+  <dialog aria-label="Artwork viewer">
+    <button class="dismiss">Close X</button>
+    <div class="viewer"><img alt=""></div>
+    <div class="controls">
+      <button class="back" aria-label="Previous image">←</button>
+      <button id="zoom">Zoom +</button>
+      <button class="forward" aria-label="Next image">→</button>
+    </div>
+  </dialog>
+  <noscript>Please enable JavaScript to view the portfolio.</noscript>
+</body>
+</html>
